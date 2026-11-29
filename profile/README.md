@@ -5,10 +5,11 @@ Agentisches Coding und KI-Einführung, anbieterunabhängig.
 
 Ich arbeite täglich mit ChatGPT/Codex, Claude Code und Hermes Agent, dazu praktisch mit europäischen und lokalen Modellen (z. B. Mistral),
 und helfe Unternehmen, KI praktisch einzuführen: nach Aufgabe, Datenschutz und Budget, nicht nach Hersteller.
+Ich arbeite agentisch mit Cursor.
 
 Mein Anspruch: **KI nicht nur verstehen, sondern in echte Wertschöpfung übersetzen.**
 
-🌐 [moeller-advisory.com](https://www.moeller-advisory.com) · [LinkedIn](https://www.linkedin.com/in/malte-möller-bpm-intelligent-automation)
+🌐 [moeller-advisory.com](https://www.moeller-advisory.com) · [Konfigurator](https://konfigurator.moeller-advisory.com) (Beta) · [LinkedIn](https://www.linkedin.com/in/malte-m%C3%B6ller-bpm-intelligent-automation/) · [Xing](https://www.xing.com/profile/Malte_Moeller11)
 
 ## Was ich mache 🚀
 - **Agentisches Coding einführen:** Arbeitsweise, Qualitätssicherung (Tests, Reviews), Leitplanken
@@ -72,8 +73,8 @@ Mein Anspruch: **KI nicht nur verstehen, sondern in echte Wertschöpfung überse
 ![Kafka](https://img.shields.io/badge/Kafka-Streaming-black)
 
 ### Plattformen & Deployment
-![Vercel](https://img.shields.io/badge/Vercel-Hosting-black)
 ![Netlify](https://img.shields.io/badge/Netlify-Hosting-teal)
+![Vercel](https://img.shields.io/badge/Vercel-Hosting-black)
 ![Railway](https://img.shields.io/badge/Railway-Cloud-purple)
 ![Stripe](https://img.shields.io/badge/Stripe-Platform-orange)
 ![Resend](https://img.shields.io/badge/Resend-Email%20API-red)
@@ -91,4 +92,5 @@ Mein Anspruch: **KI nicht nur verstehen, sondern in echte Wertschöpfung überse
 
 ## Kontakt 📬
 ✉️ [malte@moeller-advisory.com](mailto:malte@moeller-advisory.com)
-🌐 [moeller-advisory.com](https://www.moeller-advisory.com)
+🌐 [moeller-advisory.com](https://www.moeller-advisory.com) · [Konfigurator](https://konfigurator.moeller-advisory.com) (Beta)
+[LinkedIn](https://www.linkedin.com/in/malte-m%C3%B6ller-bpm-intelligent-automation/) · [Xing](https://www.xing.com/profile/Malte_Moeller11)
